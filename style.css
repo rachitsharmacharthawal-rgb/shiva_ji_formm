@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* FULL BACKGROUND IMAGE */
+.header{
+  background: url("background.png") no-repeat center top;
+  background-size: cover;
+  min-height: 100vh; /* full screen */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 250px; /* form thoda upar, logo ke niche */
+}
+
+/* OVERLAY CONTAINER */
+.overlay-container{
+  width: 90%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* USER FORM */
+.form{
+  background: rgba(255,255,255,0.0); /* fully transparent */
+  padding: 15px;
+  width: 100%;
+}
+
+.form input,
+.form textarea{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.3);
+  font-size: 15px;
+  background: rgba(255,255,255,0.1); /* transparent inputs */
+  color: #000;
+}
+
+.form textarea{
+  resize: none;
+  height: 70px;
+}
+
+.form button{
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,152,0,0.8);
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* GROUP INFORMATION */
+.info{
+  display: none;
+  margin-top: 10px; /* form ke bilkul niche start */
+  background: rgba(255,255,255,0.0); /* fully transparent */
+  padding: 20px;
+  width: 100%;
+  font-size: 17px; /* thoda bada */
+  line-height: 1.8;
+  color: #000; /* black text */
+}
+
+.info a{
+  color: #3b5998;
+  text-decoration: none;
+}
+
+.info a:hover{
+  text-decoration: underline;
+}
